@@ -1,34 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">Buyego SACCO logo</title><desc id="desc">Green and gold community finance crest with people, crops, hills and savings coins.</desc>
-<defs>
- <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#176b45"/><stop offset="1" stop-color="#0b472f"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd65a"/><stop offset="1" stop-color="#d18a08"/></linearGradient>
-</defs>
-<circle cx="256" cy="256" r="246" fill="#fff" stroke="#0b472f" stroke-width="14"/>
-<circle cx="256" cy="256" r="229" fill="none" stroke="#e0a51b" stroke-width="7"/>
-<path d="M75 302 Q160 225 256 296 Q350 225 437 302 L437 356 L75 356Z" fill="#176b45"/>
-<path d="M75 319 Q165 260 256 322 Q347 260 437 319" fill="none" stroke="#8bc34a" stroke-width="13"/>
-<path d="M80 344 Q170 290 256 348 Q345 290 432 344" fill="none" stroke="#d4a62a" stroke-width="7"/>
-<g fill="#0b472f">
- <circle cx="150" cy="145" r="22"/><circle cx="256" cy="121" r="22"/><circle cx="362" cy="145" r="22"/>
- <path d="M116 218 Q112 174 150 170 Q188 174 184 218 L174 267 L126 267Z"/>
- <path d="M205 203 Q201 150 256 148 Q311 150 307 203 L294 267 L218 267Z"/>
- <path d="M328 218 Q324 174 362 170 Q400 174 396 218 L386 267 L338 267Z"/>
-</g>
-<g fill="#fff"><path d="M133 205 Q150 222 167 205" fill="none" stroke="#fff" stroke-width="6"/><path d="M235 183 Q256 205 277 183" fill="none" stroke="#fff" stroke-width="6"/><path d="M345 205 Q362 222 379 205" fill="none" stroke="#fff" stroke-width="6"/></g>
-<g fill="#0b472f">
- <path d="M93 282 Q95 250 127 245 Q157 250 160 282 Q126 296 93 282Z"/>
- <path d="M352 282 Q355 250 385 245 Q417 250 419 282 Q385 296 352 282Z"/>
- <path d="M240 75 Q218 42 185 60 Q207 91 240 88Z"/><path d="M272 75 Q294 42 327 60 Q305 91 272 88Z"/><path d="M256 56V103" stroke="#0b472f" stroke-width="8" fill="none"/>
-</g>
-<g fill="url(#gold)" stroke="#a96b00" stroke-width="3">
- <rect x="197" y="266" width="118" height="18" rx="8"/><ellipse cx="256" cy="266" rx="59" ry="13" fill="#ffd65a"/>
- <rect x="211" y="245" width="90" height="17" rx="7"/><ellipse cx="256" cy="245" rx="45" ry="11" fill="#ffe17a"/>
- <rect x="225" y="225" width="62" height="16" rx="7"/><ellipse cx="256" cy="225" rx="31" ry="10" fill="#ffe17a"/>
-</g>
-<path d="M42 344 Q256 318 470 344 L449 411 Q256 446 63 411Z" fill="url(#g)" stroke="#e0a51b" stroke-width="8"/>
-<text x="256" y="382" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="1.5" fill="#fff">BUYEGO SACCO</text>
-<path d="M103 425 Q256 446 409 425" fill="none" stroke="#e0a51b" stroke-width="5"/>
-<text x="256" y="464" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" letter-spacing="2" fill="#176b45">PDM • COMMUNITY FINANCE</text>
-<path d="M245 483 Q256 466 267 483 M256 480V498 M256 490Q238 474 230 488 M256 490Q274 474 282 488" fill="none" stroke="#176b45" stroke-width="5" stroke-linecap="round"/>
+<title id="title">BUYEGO SACCO</title><desc id="desc">Green and gold community finance emblem with three people, savings coins, trees, rolling hills and growing leaves.</desc>
+<defs><linearGradient id="green" x2="0" y2="1"><stop stop-color="#08703d"/><stop offset="1" stop-color="#003f25"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffd43b"/><stop offset="1" stop-color="#e89a00"/></linearGradient></defs>
+<circle cx="256" cy="256" r="246" fill="#fff" stroke="#004a2b" stroke-width="13"/><circle cx="256" cy="256" r="228" fill="none" stroke="#efa900" stroke-width="7"/>
+<path d="M73 276 Q150 212 256 278 Q363 212 439 276 L439 355H73Z" fill="#08713d"/>
+<path d="M76 286 Q170 235 256 292 Q343 235 436 286" fill="none" stroke="#8acb28" stroke-width="17"/>
+<path d="M77 316 Q165 263 256 320 Q350 263 435 316" fill="none" stroke="#49a91e" stroke-width="16"/>
+<g fill="#034c2c"><path d="M82 260q-4-28 31-34 34 6 31 34-29 12-62 0Z"/><path d="M368 260q-4-28 31-34 34 6 31 34-29 12-62 0Z"/><path d="M102 245v-40m0 15q-28-31-45-14 15 29 45 29m0-10q25-33 44-17-12 29-44 32"/><path d="M410 245v-40m0 15q-28-31-45-14 15 29 45 29m0-10q25-33 44-17-12 29-44 32"/></g>
+<g fill="#004b2b"><circle cx="160" cy="137" r="26"/><circle cx="256" cy="112" r="28"/><circle cx="352" cy="137" r="26"/><path d="M115 232q0-65 45-65t45 65l-18 52h-54Z"/><path d="M194 215q0-72 62-72t62 72l-18 70h-88Z"/><path d="M307 232q0-65 45-65t45 65l-18 52h-54Z"/></g>
+<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M135 198q25 22 50 0M228 180q28 25 56 0M327 198q25 22 50 0"/></g>
+<g fill="url(#gold)" stroke="#bd7800" stroke-width="3"><rect x="194" y="268" width="124" height="21" rx="10"/><ellipse cx="256" cy="268" rx="62" ry="15" fill="#ffdc58"/><rect x="210" y="243" width="92" height="21" rx="10"/><ellipse cx="256" cy="243" rx="46" ry="13" fill="#ffe16b"/><rect x="226" y="218" width="60" height="21" rx="10"/><ellipse cx="256" cy="218" rx="30" ry="12" fill="#ffdf5d"/></g>
+<path d="M43 343Q256 315 469 343L447 414Q256 449 65 414Z" fill="url(#green)" stroke="#eda600" stroke-width="8"/>
+<text x="256" y="391" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="43" letter-spacing="1" fill="#fff">BUYEGO SACCO</text>
+<path d="M91 424Q256 450 421 424" fill="none" stroke="#eaa400" stroke-width="6"/>
+<text x="256" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" letter-spacing="1.5" fill="#07512f">PDM • COMMUNITY FINANCE</text>
+<g fill="#08713d"><path d="M256 480q-40-40-71-20 25 39 71 30 46 9 71-30-31-20-71 20Z"/><path d="M256 478v29" stroke="#08713d" stroke-width="6"/></g>
 </svg>
