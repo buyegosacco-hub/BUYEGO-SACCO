@@ -1,0 +1,25 @@
+{
+  "name": "BUYEGO NDEJJE TOWN COUNCIL - PDM SACCO",
+  "short_name": "BUYEGO SACCO",
+  "description": "BUYEGO PDM SACCO member register, beneficiary management, repayments and reports.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0b6b3a",
+  "icons": [
+    {
+      "src": "buyego-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "buyego-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
